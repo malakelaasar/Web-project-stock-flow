@@ -87,7 +87,5 @@ Frontend URL:
 ### Roles and Claims Page
 ![Roles and Claims Page](docs/screenshots/roles-page.png)
 
-## Presentation Note
 
-Bring your laptop and present the working application in the lab as required.
 
