@@ -12,7 +12,7 @@ Main features:
 - User listing and role/claims viewer
 - Responsive UI with dark/light mode support
 
-## Setup Instructions
+## Setup Instructions 
 
 ### Prerequisites
 - Node.js and npm
